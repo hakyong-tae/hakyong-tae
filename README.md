@@ -18,29 +18,45 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/hakyong-tae/v8-jetfall"><img src="assets/jetfall.jpg" alt="V8 JETFALL" width="100%"></a><br>
-      <b><a href="https://github.com/hakyong-tae/v8-jetfall">V8 JETFALL</a></b><br>
-      <sub>제트팩 2D 슈터. OpenSoldat의 TypeScript 포팅</sub>
+      <a href="https://verse8.io/K6F5C6P"><img src="assets/wajangchang-santa.jpg" alt="와장창 산타" width="100%"></a><br>
+      <b>🎅 와장창 산타</b><br>
+      <sub>선물을 떨어뜨리지 않고 트리까지 옮기는 3D 잠입 게임</sub><br>
+      <a href="https://verse8.io/K6F5C6P">▶ 플레이</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/hakyong-tae/v8-kart-rush"><img src="assets/kart-rush.jpg" alt="V8 Kart Rush" width="100%"></a><br>
-      <b><a href="https://github.com/hakyong-tae/v8-kart-rush">V8 Kart Rush</a></b><br>
-      <sub>브라우저 카트 레이싱</sub>
+      <a href="https://verse8.io/z5P6H3R"><img src="assets/race-team-tycoon.jpg" alt="Race Team Tycoon" width="100%"></a><br>
+      <b>🏎️ Race Team Tycoon</b><br>
+      <sub>카트 한 대로 시작해 그랑프리까지 가는 복셀 3D 레이싱 팀 경영 게임</sub><br>
+      <a href="https://verse8.io/z5P6H3R">▶ 플레이</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/hakyong-tae/scummvm-web-v8"><img src="assets/lure.jpg" alt="Lure of the Temptress 한글판" width="100%"></a><br>
-      <b><a href="https://github.com/hakyong-tae/scummvm-web-v8">ScummVM Web 한글판</a></b><br>
-      <sub>고전 어드벤처에 한글 자막을 얹은 웹 버전</sub>
+      <a href="https://verse8.io/Q3U5U9Q"><img src="assets/my-football-memoir.jpg" alt="My Football Memoir" width="100%"></a><br>
+      <b>⚽ My Football Memoir</b><br>
+      <sub>1990년에 태어난 축구 선수의 0세부터 50세까지를 사는 인생 게임</sub><br>
+      <a href="https://verse8.io/Q3U5U9Q">▶ 플레이</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://verse8.io/W2z7X3u"><img src="assets/rune-ascent.jpg" alt="Rune Ascent" width="100%"></a><br>
+      <b>🐱 Rune Ascent</b><br>
+      <sub>룬을 부순 자를 찾아 5막을 오르는 덱빌딩 게임</sub><br>
+      <a href="https://verse8.io/W2z7X3u">▶ 플레이</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://verse8.io/a2B4s9g"><img src="assets/lets-car-wash.jpg" alt="Let's Car Wash!" width="100%"></a><br>
+      <b>🫧 Let's Car Wash!</b><br>
+      <sub>진흙투성이 차를 씻고 찌그러진 곳을 펴는 세차 게임</sub><br>
+      <a href="https://verse8.io/a2B4s9g">▶ 플레이</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://verse8.io/J3u8e8p"><img src="assets/pip-aces.jpg" alt="핍 에이스" width="100%"></a><br>
+      <b>🃏 핍 에이스</b><br>
+      <sub>핍 151마리로 포커 족보를 만들어 싸우는 로그라이크 덱빌딩 게임</sub><br>
+      <a href="https://verse8.io/J3u8e8p">▶ 플레이</a>
     </td>
   </tr>
 </table>
-
-**더 보기**
-
-- [OpenHV Web](https://github.com/hakyong-tae/openhv-web): .NET WebAssembly로 돌아가는 SF 실시간 전략 게임 · [▶ 플레이](https://hakyong-tae.github.io/openhv-web/)
-- [Freedoom Web](https://github.com/hakyong-tae/freedoom-web): 모바일 터치까지 되는 브라우저용 Freedoom
-- [HexGL](https://github.com/hakyong-tae/hexgl): 미래형 WebGL 레이싱 게임의 Vite 포팅
-- [Juggle 3D](https://github.com/hakyong-tae/3d-juggle-game): Three.js 축구 저글링
 
 ## 🧰 Tools
 
