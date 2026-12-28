@@ -62,10 +62,3 @@
 
 - [Game Asset Library](https://hakyong-tae.github.io/game-asset-library/): 검색해서 URL로 바로 쓰는 무료 게임 에셋 모음
 - [Korean License CBT](https://hakyong-tae.github.io/korean-license-cbt-multilang/): 외국인을 위한 한국 운전면허 필기 연습
-
-## 🌱 Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hakyong-tae/hakyong-tae/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/hakyong-tae/hakyong-tae/output/snake.svg" alt="잔디를 먹는 뱀 애니메이션" width="100%">
-</picture>
